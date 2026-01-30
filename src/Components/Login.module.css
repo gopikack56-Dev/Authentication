@@ -1,0 +1,70 @@
+.Box {
+
+    display: flex;
+    width: 500px;
+    height: 500px;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgb(232, 229, 225);
+    flex-direction: column;
+
+}
+
+.Login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+}
+
+.loginitems {
+    display: flex;
+    flex-direction: column;
+}
+
+.loginitems * {
+    padding: 7px;
+    margin: 5px;
+    inline-size: 400px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.buttons * {
+    padding: 10px;
+    margin: 10px;
+    width: 100px;
+
+}
+
+.signup {
+
+    background-color: rgb(10, 111, 7);
+    margin: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    width: 10em;
+
+}
+
+.login {
+    background-color: rgb(52, 33, 181);
+    width: 50px;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    width: 10em;
+
+
+}
+
+.link {
+    text-decoration: none;
+    color: black;
+}
