@@ -1,0 +1,36 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.welcome {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    font-style: italic;
+    font-size: 30px;
+
+
+
+}
+
+.msg {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0px;
+
+
+}
+
+.Button {
+    margin-top: 20px;
+    background-color: rgb(91, 91, 227);
+    padding: 10px;
+    border-radius: 5px;
+}

@@ -1,0 +1,80 @@
+body {
+
+    box-sizing: border-box;
+}
+
+.Box {
+
+    display: flex;
+    align-items: center;
+    height: 80vh;
+    justify-content: center;
+    box-sizing: border-box;
+
+
+
+}
+
+.Register {
+
+    width: 500px;
+    height: 500px;
+    border: 2px black solid;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+
+.RegisterItems {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.RegisterItems * {
+    inline-size: 400px;
+    padding: 7px;
+    margin: 5px;
+}
+
+/* .buttons {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+
+} */
+
+
+
+.signup {
+
+    background-color: rgb(10, 111, 7);
+    margin: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    width: 10em;
+
+}
+
+.login {
+    background-color: rgb(52, 33, 181);
+    width: 50px;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    width: 10em;
+
+
+}
+
+.link {
+    text-decoration: none;
+    color: black;
+}
