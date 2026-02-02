@@ -18,7 +18,10 @@ export default function Register() {
         console.log(data);
 
         const res = axios.post("http://localhost:5194/User/Register", data).
-            then((response) => { console.log("Data saved") })
+            then((response) => {
+                console.log("Data saved");
+                alert("Sign up");
+            })
             .catch(
                 (err) => { console.error("Error") }
 
