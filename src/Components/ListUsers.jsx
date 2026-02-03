@@ -1,32 +1,26 @@
 import React, { useContext, useEffect, useState } from 'react'
 import { AuthContext } from './AuthContext'
 import axios from 'axios';
-import styles from './ListUsers.module.css';
+import styles from '../css/ListUsers.module.css';
+import { axiosInstance } from '../api/instance';
+
+
 export default function ListUsers() {
 
 
     const { token, setToken } = useContext(AuthContext);
     const [data, setData] = useState([]);
 
+    const load = async () => {
+        const res = await axiosInstance.get("/User/all");
+        setData(res.data);
+    }
+
     useEffect(() => {
-
-        setToken(localStorage.getItem("token"));
-
+        load();
     }, [])
 
-    useEffect(() => {
-        const res = axios.get("http://localhost:5194/User/all",
-            {
-                headers: { Authorization: `Bearer ${token}` }
-            }
 
-        ).then((res) => {
-            console.log(res.data);
-            setData(res.data);
-
-        })
-            .catch((err) => { console.error("Error Found") })
-    }, [token]);
 
 
 
@@ -37,7 +31,10 @@ export default function ListUsers() {
                     <h1>List</h1>
                 </div>
 
+
                 <table className={styles.tablelay}>
+
+
                     <tbody>
 
                         {data.map((p) => (

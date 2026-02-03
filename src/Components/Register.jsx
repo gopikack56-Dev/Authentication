@@ -1,7 +1,8 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
-import styles from './Register.module.css';
+import styles from '../css/Register.module.css';
 import axios from 'axios';
+import { axiosInstance } from '../api/instance';
 
 export default function Register() {
 
@@ -10,22 +11,20 @@ export default function Register() {
     const [phone, setphone] = useState('');
     const [password, setpassword] = useState('');
 
+    const data = { name, email, phone, password };
+
+
     const handleSubmit = (e) => {
         e.preventDefault();
-        const data = {
-            name, email, phone, password
+        try {
+            const res = axiosInstance.post("/User/register", data);
+            console.log(res.data);
+            alert("Registered");
         }
-        console.log(data);
+        catch (error) {
+            alert(error);
+        }
 
-        const res = axios.post("http://localhost:5194/User/Register", data).
-            then((response) => {
-                console.log("Data saved");
-                alert("Sign up");
-            })
-            .catch(
-                (err) => { console.error("Error") }
-
-            )
 
     }
 

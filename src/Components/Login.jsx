@@ -1,9 +1,10 @@
 import React, { useContext, useState } from 'react'
 import { Link } from 'react-router-dom'
-import styles from './Login.module.css';
+import styles from '../css/Login.module.css';
 import axios from 'axios';
 import { AuthContext } from './AuthContext';
 import { useNavigate } from 'react-router-dom';
+import { axiosInstance } from '../api/instance';
 
 
 export default function Login() {
@@ -17,30 +18,21 @@ export default function Login() {
     }
     console.log(data);
 
-    const handlesubmit = (e) => {
-        e.preventDefault();
-        const res = axios.post("http://localhost:5194/api/Login/Authenticate", data).
-            then((response) => {
-                if (!response.data) {
-                    alert("Error logging in")
-                    return;
-                }
-                alert("Logged in");
-                const datatoken = response.data;
+    const logindata = async () => {
 
-                localStorage.setItem("token", response.data);
-                setToken(datatoken);
-
-                navigate("/welcome");
-            }).
-            catch((err) => alert("Error logging"));
-
-
+        const res = await axiosInstance.post("/Login/Authenticate", data);
+        console.log(res.data);
+        localStorage.setItem("token", res.data);
+        setToken(res.data);
+        navigate("/welcome");
     }
 
 
+    const handlesubmit = (e) => {
+        e.preventDefault();
+        logindata();
 
-
+    }
 
 
     return (
