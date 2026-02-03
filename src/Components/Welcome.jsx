@@ -12,7 +12,7 @@ export default function Welcome() {
 
     const navigate = useNavigate();
 
-    const { token, setToken } = useContext(AuthContext);
+
     const [message, setmessage] = useState("");
 
     const HandleChange = (e) => {

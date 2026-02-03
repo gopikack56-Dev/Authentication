@@ -8,7 +8,7 @@ import { axiosInstance } from '../api/instance';
 export default function ListUsers() {
 
 
-    const { token, setToken } = useContext(AuthContext);
+
     const [data, setData] = useState([]);
 
     const load = async () => {

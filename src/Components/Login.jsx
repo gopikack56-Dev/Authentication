@@ -9,7 +9,7 @@ import { axiosInstance } from '../api/instance';
 
 export default function Login() {
 
-    const { userName, setUserName, password, setPassword, token, setToken } = useContext(AuthContext);
+    const { userName, setUserName, password, setPassword } = useContext(AuthContext);
     const navigate = useNavigate();
 
     const data = {
@@ -23,7 +23,6 @@ export default function Login() {
         const res = await axiosInstance.post("/Login/Authenticate", data);
         console.log(res.data);
         localStorage.setItem("token", res.data);
-        setToken(res.data);
         navigate("/welcome");
     }
 
