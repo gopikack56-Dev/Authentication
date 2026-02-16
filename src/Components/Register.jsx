@@ -1,17 +1,22 @@
-import React, { useState } from 'react'
-import { Link } from 'react-router-dom'
+import React, { useContext, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import styles from '../css/Register.module.css';
-import axios from 'axios';
 import { axiosInstance } from '../api/instance';
+import { AuthContext } from './AuthContext';
 
 export default function Register() {
 
-    const [name, setname] = useState('');
-    const [email, setemail] = useState('');
-    const [phone, setphone] = useState('');
-    const [password, setpassword] = useState('');
+    const { name, setName, userName, setUserName, phone, setPhone } = useContext(AuthContext);
+    const [password, setPassword] = useState('');
 
-    const data = { name, email, phone, password };
+    const navigate = useNavigate();
+
+    const data = {
+        "name": name,
+        "email": userName,
+        "phone": phone,
+        "password": password
+    };
 
 
     const handleSubmit = (e) => {
@@ -28,48 +33,40 @@ export default function Register() {
 
     }
 
-
-
-
+    const loginpage = () => {
+        navigate("/login");
+    }
 
 
     return (
         <form onSubmit={handleSubmit}>
             <div className={styles.Box}>
-
                 <div className={styles.Register}>
                     <h2>Register</h2>
                     <div className={styles.RegisterItems}>
                         <label htmlFor='name'>Name :</label>
                         <input name='name' id="name" type="text" value={name}
-                            placeholder='Enter your name' onChange={(e) => setname(e.target.value)}></input>
+                            placeholder='Enter your name' onChange={(e) => setName(e.target.value)}></input>
 
                         <label htmlFor='email'>Email :</label>
-                        <input name='email' id="email" type="text" value={email}
-                            placeholder='Enter your email' onChange={(e) => setemail(e.target.value)}></input>
+                        <input name='email' id="email" type="text" value={userName}
+                            placeholder='Enter your email' onChange={(e) => setUserName(e.target.value)}></input>
 
                         <label htmlFor='phone'>Phone :</label>
                         <input name='phone' id="phone" type="text" value={phone}
-                            placeholder='Enter your phone no' onChange={(e) => setphone(e.target.value)}></input>
+                            placeholder='Enter your phone no' onChange={(e) => setPhone(e.target.value)}></input>
 
                         <label htmlFor='password'>Password :</label>
-                        <input name='password' id="password" type="text" value={password}
-                            placeholder='Enter a password' onChange={(e) => setpassword(e.target.value)}></input>
+                        <input name='password' id="password" type="password" value={password}
+                            placeholder='Enter a password' onChange={(e) => setPassword(e.target.value)}></input>
                     </div>
 
                     <div className={styles.buttons}>
                         <button className={styles.signup} type="submit">Sign up</button>
-                        <button className={styles.login}><Link to="/login" className={styles.link}>Login</Link></button>
+                        <button type="button" className={styles.login} onClick={loginpage}>Login</button>
 
                     </div>
-
-
-
                 </div>
-
-
-
-
 
             </div>
         </form>

@@ -1,12 +1,19 @@
+body {
+
+    background-color: rgb(213, 229, 253);
+}
+
 .Box {
 
     display: flex;
-    width: 500px;
+    width: 400px;
     height: 500px;
     align-items: center;
     justify-content: flex-start;
-    background-color: rgb(232, 229, 225);
+    padding: 20px;
+
     flex-direction: column;
+    background-color: white;
 
 }
 
@@ -18,48 +25,42 @@
 }
 
 .loginitems {
+    padding-top: 20px;
     display: flex;
     flex-direction: column;
 }
 
 .loginitems * {
-    padding: 7px;
+    padding-bottom: 5px;
     margin: 5px;
-    inline-size: 400px;
+
 }
 
 .buttons {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
 
     align-items: center;
     justify-content: center;
 }
 
-.buttons * {
-    padding: 10px;
-    margin: 10px;
-    width: 100px;
 
-}
 
 .signup {
 
-    background-color: rgb(10, 111, 7);
-    margin: 20px;
-    padding: 10px;
+    background-color: rgba(39, 12, 215, 0.923);
+    margin: 15px;
     border-radius: 5px;
-    width: 10em;
 
 }
 
 .login {
-    background-color: rgb(52, 33, 181);
-    width: 50px;
-    margin: 20px;
-    padding: 10px;
-    border-radius: 5px;
-    width: 10em;
+    background-color: rgba(44, 13, 240, 0.923);
+
+    margin: 15px;
+    padding: 7px;
+    border-radius: 10px;
+    width: 26em;
 
 
 }
@@ -67,4 +68,11 @@
 .link {
     text-decoration: none;
     color: black;
+}
+
+.loginitems input {
+    inline-size: 300px;
+    padding-top: 5px;
+
+
 }

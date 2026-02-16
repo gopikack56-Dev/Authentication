@@ -1,0 +1,34 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.Dashboard {
+    /* margin: 5px; */
+
+    display: grid;
+    /* grid-template-areas: "header" " content" "footer"; */
+    grid-template-rows: 1fr 7fr 1fr;
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+    padding-left: 25px;
+    padding-right: 25px;
+
+
+}
+
+
+
+.footer {
+    /* grid-area: footer; */
+    background-color: rgba(222, 221, 233, 0.3);
+}
+
+.content {
+
+    /* grid-area: content; */
+    /* background-color: rgb(82, 154, 154); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,104 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.header {
+    /* grid-area: header; */
+
+    color: rgb(1, 17, 19);
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding-top: 20px;
+
+    padding-left: 10px;
+    background-color: rgb(213, 228, 242);
+
+
+
+}
+
+.logo {
+
+    padding-top: 5px;
+}
+
+.nav {
+    /* flex: 1; */
+    display: flex;
+    align-items: start;
+    padding-right: 20px;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: "bold";
+}
+
+
+.nav ul li {
+    display: inline-block;
+
+    padding: 5px 20px;
+
+
+}
+
+.search {
+    padding-top: 5px;
+}
+
+.nav ul li:hover {
+    background-color: hsl(33, 24%, 91%);
+}
+
+.dropdown {
+    display: inline-block;
+    padding-right: 20px;
+    cursor: pointer;
+}
+
+.drop {
+
+    position: absolute;
+    padding-right: 10px;
+    padding-top: 20px;
+
+    background-color: lch(100% 0.01 296.81 / 0.558);
+    box-shadow: 2px 5px hsla(0, 0%, 0%, 0.158);
+
+    display: none;
+
+}
+
+.drop a {
+    display: block;
+    text-decoration: none;
+    padding: 15px;
+    color: black;
+}
+
+.dropdown:hover .drop {
+    display: block;
+
+}
+
+
+.cartpage {
+
+    display: block;
+    position: absolute;
+    background-color: aliceblue;
+    width: 300px;
+    height: 100vh;
+}
+
+.cartdrop {
+    display: inline-block;
+
+}
+
+.cartdrop p {}

@@ -1,0 +1,27 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.searchbar {
+
+    border: .1px solid rgb(190, 171, 171);
+    background-color: rgb(254, 254, 254);
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 20px;
+}
+
+.searchbar input {
+
+    padding: 10px 60px;
+    border: none;
+
+
+}
+
+input:focus {
+
+    outline: none;
+
+}

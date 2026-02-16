@@ -1,0 +1,77 @@
+body {}
+
+.productpage {
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 80vh;
+    background-color: hsl(217, 94%, 94%);
+
+
+
+}
+
+.img {
+
+    width: 700px;
+    height: 500px;
+
+}
+
+.buy {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px
+}
+
+.action {
+
+    display: grid;
+
+
+
+
+
+}
+
+.detail {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(225, 234, 241);
+    gap: 50px;
+    border-bottom: 1px solid black;
+
+
+}
+
+.detail h2 {
+    color: goldenrod;
+}
+
+.button1 {
+    padding: 10px 55px;
+    background-color: rgb(197, 208, 226);
+    border: none;
+    border-radius: 2px;
+}
+
+.button2 {
+    padding: 10px 55px;
+    background-color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 2px;
+}
+
+.button2:hover {
+    background-color: rgb(152, 195, 232);
+    box-shadow: 1px 1px black;
+}
+
+.cartdrop {
+    position: absolute;
+}
